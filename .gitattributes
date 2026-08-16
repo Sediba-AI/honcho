@@ -1,0 +1,5 @@
+# Force LF line endings for shell scripts so the Docker entrypoint
+# is always checked out as LF (sh chokes on CRLF: 'set: Illegal option -').
+* text=auto eol=lf
+*.sh text eol=lf
+docker/entrypoint.sh text eol=lf
